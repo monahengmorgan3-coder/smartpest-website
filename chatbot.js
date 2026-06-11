@@ -54,7 +54,12 @@
     {
       keys: ['price', 'cost', 'quote', 'how much', 'charge', 'fee'],
       reply: 'Pricing depends on your property size and the type of treatment needed, so we start with a FREE on-site assessment — no obligation. 📋\n\nFor a fast quote, send us a message on WhatsApp (+266 6313 3336) or use the "Request a Free Quote" form on this page.',
-      chips: ['Open WhatsApp', 'Contact info', 'Our services']
+      chips: ['Open WhatsApp', 'How to pay', 'Our services']
+    },
+    {
+      keys: ['pay', 'payment', 'bank', 'eft', 'transfer', 'deposit', 'mpesa', 'm-pesa', 'ecocash', 'account number', 'banking', 'invoice'],
+      reply: 'You can pay us in three easy ways: 💳\n\n🏦 Bank Transfer / EFT — directly into our business account\n📲 M-Pesa (Vodacom Lesotho)\n💸 EcoCash (Econet Telecom Lesotho)\n\nAll the account details are in the "Make a Payment" section of this page. After paying, please send your proof of payment to WhatsApp +266 6313 3336 so we can confirm it and issue your receipt. 🧾',
+      chips: ['How to pay', 'Open WhatsApp', 'Get a quote']
     },
     {
       keys: ['book', 'appointment', 'schedule', 'visit', 'come', 'assessment'],
@@ -120,7 +125,8 @@
     'Contact info': 'contact',
     'Is it safe?': 'safety',
     'How it works': 'how it works',
-    'Open WhatsApp': '__whatsapp__'
+    'Open WhatsApp': '__whatsapp__',
+    'How to pay': '__payments__'
   };
 
   function addMsg(text, who) {
@@ -176,6 +182,17 @@
         t.remove();
         addMsg('Opening WhatsApp for you… 💬 If it didn\'t open, message us directly at +266 6313 3336.', 'bot');
         setChips(['Our services', 'Contact info']);
+      }, 600);
+      return;
+    }
+    if (mapped === '__payments__') {
+      addMsg(text, 'user');
+      document.getElementById('payments').scrollIntoView({ behavior: 'smooth' });
+      const t = showTyping();
+      setTimeout(() => {
+        t.remove();
+        addMsg('Taking you to the "Make a Payment" section… 💳 You\'ll find our bank, M-Pesa and EcoCash details there, plus a form to send us your proof of payment.', 'bot');
+        setChips(['Open WhatsApp', 'Get a quote']);
       }, 600);
       return;
     }

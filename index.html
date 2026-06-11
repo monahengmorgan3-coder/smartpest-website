@@ -33,6 +33,7 @@
       <a href="#services">Services</a>
       <a href="#approach">Our Approach</a>
       <a href="#safety">Safety</a>
+      <a href="#payments">Payments</a>
       <a href="#contact">Contact</a>
       <a href="#contact" class="nav-cta">Get a Free Quote</a>
     </nav>
@@ -234,8 +235,36 @@
     </div>
   </section>
 
+  <!-- ===== Payments ===== -->
+  <section class="section" id="payments">
+    <div class="section-head reveal">
+      <p class="kicker">Easy &amp; secure</p>
+      <h2>Make a <span class="grad">Payment</span></h2>
+      <p class="lead">Pay your invoice or chemical product order directly into our business account
+        using any of the options below, then send us your proof of payment so we can confirm it and
+        issue your receipt.</p>
+    </div>
+    <div class="pay-grid" id="payMethods"></div>
+    <div class="pay-steps reveal">
+      <div class="pay-step tilt-card"><b>1</b> Pay using your preferred method</div>
+      <div class="pay-step tilt-card"><b>2</b> Send proof of payment on WhatsApp</div>
+      <div class="pay-step tilt-card"><b>3</b> We confirm &amp; issue your receipt</div>
+    </div>
+    <form class="contact-form tilt-card reveal pay-form" id="payForm">
+      <h3>Notify Us of Your Payment</h3>
+      <input type="text" id="pName" placeholder="Your name / business name" required />
+      <input type="text" id="pRef" placeholder="Invoice or order number (if any)" />
+      <input type="number" id="pAmount" min="1" step="0.01" placeholder="Amount paid (Maloti)" required />
+      <select id="pMethod" required>
+        <option value="" disabled selected>Payment method used…</option>
+      </select>
+      <button type="submit" class="btn btn-primary full">Send Proof of Payment via WhatsApp →</button>
+      <p class="form-note">Opens WhatsApp so you can attach your proof of payment (screenshot or deposit slip).</p>
+    </form>
+  </section>
+
   <!-- ===== Contact ===== -->
-  <section class="section" id="contact">
+  <section class="section section-alt" id="contact">
     <div class="section-head reveal">
       <p class="kicker">Get in touch</p>
       <h2>Contact <span class="grad">Us</span></h2>
@@ -300,6 +329,7 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="payments.js"></script>
   <script src="app.js"></script>
   <script src="chatbot.js"></script>
 </body>
