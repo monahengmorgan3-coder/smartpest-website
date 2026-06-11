@@ -1,0 +1,17 @@
+{
+  "name": "Smart Pest Solutions",
+  "short_name": "SmartPest",
+  "description": "Pest control, weed management, cleaning & disinfection across Lesotho.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fffaf4",
+  "theme_color": "#f08a24",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

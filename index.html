@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Pest Solutions | Pest Control, Weed Management & Cleaning — Lesotho</title>
+  <meta name="description" content="Smart Pest Solutions is a proudly Basotho-owned company specializing in pest control, weed management, cleaning & disinfection, and ready-to-use chemical solutions across Lesotho." />
+  <meta name="theme-color" content="#f08a24" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SmartPest" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== 3D Background Canvas ===== -->
+  <canvas id="bg3d"></canvas>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">
+      <span class="brand-smart">Sm<span class="brand-eye">&#128065;</span>rt<b>pest</b></span>
+      <span class="brand-sub">Solutions</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#safety">Safety</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-cta">Get a Free Quote</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content reveal">
+      <p class="hero-badge">🇱🇸 Proudly Basotho-Owned &nbsp;•&nbsp; Reg. No. A2025/24828</p>
+      <h1>Smart Protection for a <span class="grad">Pest-Free</span>, <span class="grad2">Healthier</span> Environment</h1>
+      <p class="hero-text">
+        Smart Pest Solutions specializes in pest control, weed management, cleaning &amp; disinfection,
+        and the production and supply of ready-to-use chemical solutions — serving households,
+        businesses, and government institutions across Lesotho.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Our Services</a>
+        <a href="https://wa.me/26663133336" target="_blank" rel="noopener" class="btn btn-ghost">💬 WhatsApp Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat tilt-card"><b>4</b><span>Service Lines</span></div>
+        <div class="stat tilt-card"><b>100%</b><span>Certified Handlers</span></div>
+        <div class="stat tilt-card"><b>365</b><span>Days of Protection</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="orbit-scene" id="orbitScene">
+        <div class="shield-3d">
+          <div class="shield-face">🛡️</div>
+          <div class="shield-ring r1"></div>
+          <div class="shield-ring r2"></div>
+          <div class="shield-ring r3"></div>
+          <div class="orbiter o1">🐜</div>
+          <div class="orbiter o2">🪳</div>
+          <div class="orbiter o3">🐀</div>
+          <div class="orbiter o4">🦟</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">Scroll<br/>▾</div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <p class="kicker">Introduction</p>
+      <h2>About <span class="grad">Us</span></h2>
+      <p class="lead">
+        Smart Pest Solutions is a proudly Basotho-owned company specializing in pest control, weed
+        management, cleaning &amp; disinfection, and the production and supply of ready-to-use chemical
+        solutions. With our extensive knowledge and commitment to environmental safety, we offer
+        dependable services to households, businesses, and government institutions across Lesotho.
+        We take pride in our innovative approach and dedication to ensuring health, hygiene, and
+        safety in every environment we serve.
+      </p>
+    </div>
+    <div class="cards-3 about-cards">
+      <article class="card tilt-card reveal teal">
+        <div class="card-icon">🏔️</div>
+        <h3>Our Mission</h3>
+        <p>To provide effective, safe, and sustainable pest control and hygiene solutions through quality
+        service, trusted products, and professional expertise — improving the well-being of our clients
+        and communities.</p>
+      </article>
+      <article class="card tilt-card reveal orange">
+        <div class="card-icon">👁️</div>
+        <h3>Our Vision</h3>
+        <p>To become Lesotho's leading provider of integrated pest management and hygiene solutions,
+        known for innovation, reliability, and customer satisfaction.</p>
+      </article>
+      <article class="card tilt-card reveal pink">
+        <div class="card-icon">👥</div>
+        <h3>Our People</h3>
+        <p>We are driven by a team of skilled professionals who are trained, certified, and passionate
+        about excellence. From technicians to chemical handlers and customer support, every member is
+        committed to delivering high-quality service with integrity, attention to detail, and a
+        customer-first attitude.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Values ===== -->
+  <section class="section section-alt" id="values">
+    <div class="section-head reveal">
+      <p class="kicker">What drives us</p>
+      <h2>Our <span class="grad">Values</span></h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-item tilt-card reveal"><span class="value-num">1</span><div><h4>Integrity</h4><p>We are honest and ethical in everything we do.</p></div></div>
+      <div class="value-item tilt-card reveal"><span class="value-num green">2</span><div><h4>Excellence</h4><p>We strive for quality, professionalism, and continuous improvement.</p></div></div>
+      <div class="value-item tilt-card reveal"><span class="value-num">3</span><div><h4>Customer Focus</h4><p>We build lasting relationships by meeting and exceeding client expectations.</p></div></div>
+      <div class="value-item tilt-card reveal"><span class="value-num green">4</span><div><h4>Safety</h4><p>We prioritize the health of our clients, team, and the environment.</p></div></div>
+      <div class="value-item tilt-card reveal"><span class="value-num">5</span><div><h4>Innovation</h4><p>We embrace new technologies and methods to deliver better solutions.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section" id="services">
+    <div class="section-head reveal">
+      <p class="kicker">What we do</p>
+      <h2>Our <span class="grad">Services</span></h2>
+    </div>
+    <div class="cards-2">
+      <article class="service-card tilt-card reveal">
+        <div class="service-icon">🐜</div>
+        <h3>Pest Control Services</h3>
+        <ul>
+          <li>Residential and commercial pest control</li>
+          <li>Rodent, cockroach, termite, and ant treatment</li>
+          <li>Fly, wasp, gulls, bird control and mosquito control</li>
+          <li>Seasonal pest programs (Summer, Fall, Winter, Spring)</li>
+        </ul>
+      </article>
+      <article class="service-card tilt-card reveal">
+        <div class="service-icon">🌿</div>
+        <h3>Weed Control Services</h3>
+        <ul>
+          <li>Herbicide application for lawns, pavements, and open grounds</li>
+          <li>Agricultural and industrial weed treatment solutions</li>
+          <li>Tree destruction, broadleaf weeds, annual and perennial weeds</li>
+        </ul>
+      </article>
+      <article class="service-card tilt-card reveal">
+        <div class="service-icon">🧼</div>
+        <h3>Cleaning &amp; Disinfection</h3>
+        <ul>
+          <li>Office and residential cleaning</li>
+          <li>Post-construction cleaning</li>
+          <li>High-touch surface disinfection (COVID-19 protocols)</li>
+          <li>Deep cleaning and sanitization for schools, clinics, and commercial premises</li>
+        </ul>
+      </article>
+      <article class="service-card tilt-card reveal">
+        <div class="service-icon">🧪</div>
+        <h3>Chemical Products for Sale</h3>
+        <ul>
+          <li>Rodenticides (ready-to-use bait packs)</li>
+          <li>Herbicides (broadleaf &amp; grass weeds) and insecticides (indoor &amp; outdoor)</li>
+          <li>Full pit toilet chemicals (breaks down waste, reduces smell)</li>
+          <li>Bad-smell toilet chemicals &amp; toilet blockage solutions</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Approach ===== -->
+  <section class="section section-alt" id="approach">
+    <div class="section-head reveal">
+      <p class="kicker">Service approach &amp; quality assurance</p>
+      <h2>How We <span class="grad">Work</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="t-step reveal"><span class="t-num">1</span><div><h4>Service Assessments</h4><p>Before service begins, we evaluate the client's property to understand specific needs and challenges.</p></div></div>
+      <div class="t-step reveal"><span class="t-num">2</span><div><h4>In-Depth Inspection</h4><p>Our trained inspectors identify infestation sources, breeding areas, and hygiene gaps.</p></div></div>
+      <div class="t-step reveal"><span class="t-num">3</span><div><h4>Documentation &amp; Reporting</h4><p>Clients receive a detailed report of findings, applied solutions, safety guidelines, and treatment schedules.</p></div></div>
+      <div class="t-step reveal"><span class="t-num">4</span><div><h4>Account Management Review</h4><p>We maintain strong client relationships through consistent communication, periodic reviews, and service feedback.</p></div></div>
+      <div class="t-step reveal"><span class="t-num">5</span><div><h4>Seasonal Pest Programs</h4><p><b>Summer</b> – insect &amp; rodent control • <b>Fall</b> – preventive treatments &amp; rodent baiting • <b>Winter</b> – indoor pest monitoring &amp; treatment • <b>Spring</b> – lawn care, weed control &amp; pest barriers.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ===== Partnership ===== -->
+  <section class="section" id="partnership">
+    <div class="section-head reveal">
+      <p class="kicker">Client incentives</p>
+      <h2>Partnership <span class="grad">Benefits</span></h2>
+      <p class="lead">We value long-term partnerships and client loyalty. Contract clients enjoy:</p>
+    </div>
+    <div class="benefits reveal">
+      <div class="benefit tilt-card">✅ Free pest control at the homes of key client personnel during active service contracts</div>
+      <div class="benefit tilt-card">⚡ Priority scheduling and a dedicated support line for fast response</div>
+      <div class="benefit tilt-card">🗂️ Customized service plans tailored to your facilities</div>
+      <div class="benefit tilt-card">🎓 On-site awareness &amp; safety training for your team</div>
+      <div class="benefit tilt-card">📈 Monthly performance reviews to continuously improve our service</div>
+    </div>
+    <p class="quote-band reveal">By choosing Smart Pest Solutions, you are not just selecting a service provider — you are gaining a
+      dedicated partner committed to the safety, cleanliness, and smooth operation of your environment.</p>
+  </section>
+
+  <!-- ===== Safety ===== -->
+  <section class="section section-alt" id="safety">
+    <div class="section-head reveal">
+      <p class="kicker">Health &amp; safety</p>
+      <h2>Our <span class="grad">Commitment</span></h2>
+      <p class="lead">Safety is our highest priority — for our clients, their property, and our staff. We adhere to
+        strict safety standards and environmentally responsible practices in every service we provide.</p>
+    </div>
+    <div class="safety-grid">
+      <div class="safety-item reveal">🚫 We avoid liquid chemicals indoors — protecting people, electronics, and furniture.</div>
+      <div class="safety-item reveal">🌫️ Safer methods like baiting and fogging: effective, non-intrusive, minimal exposure.</div>
+      <div class="safety-item reveal">📦 Indoor bait stations for controlled, long-lasting, safe rodenticide application.</div>
+      <div class="safety-item reveal">🥽 Full PPE worn at all times during chemical handling and service delivery.</div>
+      <div class="safety-item reveal">📄 Material Safety Data Sheets (MSDS) provided for all chemicals used.</div>
+      <div class="safety-item reveal">⚠️ Treated areas clearly marked, with advice on safe re-entry times.</div>
+      <div class="safety-item reveal">♻️ Proper chemical storage, transport &amp; disposal per national regulations.</div>
+      <div class="safety-item reveal">🎓 Staff regularly trained on the latest safety protocols and legislation.</div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="section-head reveal">
+      <p class="kicker">Get in touch</p>
+      <h2>Contact <span class="grad">Us</span></h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-card tilt-card reveal">
+        <a class="c-row" href="tel:+26669141413"><span>📞</span> +266 6914 1413</a>
+        <a class="c-row" href="https://wa.me/26663133336" target="_blank" rel="noopener"><span>💬</span> +266 6313 3336 (WhatsApp)</a>
+        <a class="c-row" href="mailto:smartpestsolutions1413@gmail.com"><span>✉️</span> smartpestsolutions1413@gmail.com</a>
+        <div class="c-row"><span>📍</span> Ha Mabote, next to Spinning Wheel Complex, Maseru, Lesotho</div>
+        <div class="c-socials">
+          <span title="LinkedIn: Smart Pest Solutions">in</span>
+          <span title="Facebook: Smart Pest Solutions">f</span>
+          <span title="X: Smart Pest Solutions">𝕏</span>
+        </div>
+      </div>
+      <form class="contact-form tilt-card reveal" id="quoteForm">
+        <h3>Request a Free Quote</h3>
+        <input type="text" id="qName" placeholder="Your name" required />
+        <input type="tel" id="qPhone" placeholder="Phone / WhatsApp number" required />
+        <select id="qService" required>
+          <option value="" disabled selected>Select a service…</option>
+          <option>Pest Control</option>
+          <option>Weed Control</option>
+          <option>Cleaning &amp; Disinfection</option>
+          <option>Chemical Products</option>
+        </select>
+        <textarea id="qMsg" rows="3" placeholder="Tell us about your pest or cleaning problem…"></textarea>
+        <button type="submit" class="btn btn-primary full">Send via WhatsApp →</button>
+        <p class="form-note">Opens WhatsApp with your message pre-filled — no account data is stored.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p><b>Smart Pest Solutions (PTY) LTD</b> • Reg. No. A2025/24828 • Proudly Basotho-owned 🇱🇸</p>
+    <p>© <span id="year"></span> Smart Pest Solutions. Health • Hygiene • Safety.</p>
+  </footer>
+
+  <!-- ===== Chatbot ===== -->
+  <button class="chat-fab" id="chatFab" aria-label="Open chat">
+    <span class="chat-fab-icon">💬</span>
+    <span class="chat-fab-ring"></span>
+  </button>
+
+  <div class="chat-window" id="chatWindow" aria-hidden="true">
+    <div class="chat-header">
+      <div class="chat-avatar">🐞</div>
+      <div>
+        <b>PestBot</b>
+        <small>Smart Pest Solutions assistant</small>
+      </div>
+      <button class="chat-close" id="chatClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-chips" id="chatChips"></div>
+    <form class="chat-input" id="chatForm">
+      <input type="text" id="chatText" placeholder="Ask about services, prices, booking…" autocomplete="off" />
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="app.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
